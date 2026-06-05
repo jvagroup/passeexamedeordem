@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url><loc>https://passeexamedeordem.com.br/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/sobre</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <url><loc>https://passeexamedeordem.com.br/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/blog/metodo/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/blog/banca-fgv/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/blog/reprovacao/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/blog/disciplinas/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/blog/exame/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/blog/rotina/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+
+  <url><loc>https://passeexamedeordem.com.br/blog/reprovacao/reprovei-na-oab-o-que-fazer</loc><lastmod>2026-06-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/blog/rotina/estudar-oab-1-hora-por-dia</loc><lastmod>2026-06-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://passeexamedeordem.com.br/blog/exame/oab-47-mudanca-data-preco</loc><lastmod>2026-06-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+</urlset>

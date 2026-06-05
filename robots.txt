@@ -1,0 +1,35 @@
+# robots.txt — Passe Exame de Ordem
+# Busca tradicional e mecanismos de IA liberados (estratégia AEO).
+
+User-agent: *
+Allow: /
+
+# Crawlers de IA explicitamente permitidos (AEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://passeexamedeordem.com.br/sitemap.xml
