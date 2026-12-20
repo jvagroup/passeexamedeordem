@@ -289,3 +289,52 @@ tr:last-child td{border-bottom:none}
 /* Chamada discreta no meio do artigo ------------------------------------- */
 .cta-linha{border-left:4px solid var(--silo);background:var(--silo-suave);padding:12px 16px;border-radius:0 10px 10px 0;margin:28px 0;font-size:.95rem}
 .cta-linha a{font-weight:700;color:var(--tinta);white-space:nowrap}
+
+/* ==========================================================================
+   MODERNIZAÇÃO 2026-12 (camada por cima do estilo original)
+   ========================================================================== */
+:root{--raio:20px;--sombra:0 1px 2px rgba(42,36,51,.06),0 12px 32px -18px rgba(74,53,112,.28)}
+body{background:linear-gradient(180deg,#fff 0,var(--off-white) 420px)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:6px}
+.topbar{background:rgba(255,255,255,.82);box-shadow:0 1px 0 rgba(42,36,51,.04)}
+.topbar nav{align-items:center}
+.topbar nav a.nav-cta{background:var(--coral);color:#fff;padding:8px 16px;border-radius:999px;box-shadow:0 8px 20px -10px rgba(232,115,106,.8)}
+.topbar nav a.nav-cta:hover{color:#fff;background:#d9625a}
+@media(max-width:480px){.topbar nav{display:flex;gap:0}.topbar nav a:not(.nav-cta){display:none}.topbar nav a.nav-cta{font-size:.85rem;padding:7px 14px}}
+/* Barra de leitura (navegadores com animação por rolagem) */
+@supports (animation-timeline: scroll()){
+  .topbar::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:linear-gradient(90deg,var(--silo),var(--coral));transform-origin:0 50%;transform:scaleX(0);animation:leitura linear both;animation-timeline:scroll(root)}
+  @keyframes leitura{to{transform:scaleX(1)}}
+}
+h1{letter-spacing:-.02em}
+.resposta-rapida,.faq details,.leia-card,.post-card,.silo-card,.tabela{box-shadow:var(--sombra);border-color:rgba(230,223,212,.8)}
+.post-card,.leia-card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s}
+.post-card:hover,.leia-card:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(42,36,51,.06),0 20px 40px -20px rgba(74,53,112,.4)}
+.cta-fim{background:linear-gradient(135deg,var(--roxo-escuro),var(--roxo))}
+.cta-fim .cta-btn{background:var(--coral);color:#fff;box-shadow:0 12px 26px -12px rgba(232,115,106,.9)}
+.cta-btn{padding:14px 28px}
+/* Home */
+.hero-home{padding:56px 0 34px}
+.hero-home h1{max-width:20ch}
+.hero-home .eyebrow{color:var(--coral);background:rgba(232,115,106,.12)}
+.contagem{margin:18px 0 0;font-size:.9rem;font-weight:700;color:var(--roxo-escuro)}
+.portas-sec{padding:20px 0 10px}
+.portas{display:grid;gap:12px}
+.porta{display:block;text-decoration:none;color:var(--tinta);background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:18px 20px;box-shadow:var(--sombra);transition:transform .18s,border-color .18s}
+.porta:hover{transform:translateY(-3px);border-color:var(--roxo)}
+.porta span{display:block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--coral)}
+.porta b{display:block;font-family:var(--display);font-weight:600;font-size:1.2rem;color:var(--roxo-escuro);margin:4px 0 2px}
+.porta small{color:var(--cinza);font-size:.88rem}
+h2.todos{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,4vw,2rem);color:var(--roxo-escuro);margin:34px 0 4px}
+@media(min-width:620px){.portas{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.portas{grid-template-columns:repeat(3,1fr)}}
+/* Barra de compra nos artigos (celular) */
+.barra-artigo{display:none}
+@media(max-width:760px){
+  .barra-artigo{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 16px;background:var(--roxo-escuro);color:#fff;text-decoration:none;border-radius:16px;box-shadow:0 16px 36px -12px rgba(23,18,33,.55);transform:translateY(140%);transition:transform .25s ease}
+  .barra-artigo.on{transform:none}
+  .barra-artigo b{display:block;font-size:.95rem}
+  .barra-artigo small{display:block;font-size:.75rem;color:rgba(255,255,255,.75)}
+  .barra-artigo em{font-style:normal;font-weight:800;background:var(--coral);padding:9px 16px;border-radius:999px;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
