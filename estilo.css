@@ -338,3 +338,17 @@ h2.todos{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,4vw,2
   .barra-artigo em{font-style:normal;font-weight:800;background:var(--coral);padding:9px 16px;border-radius:999px;font-size:.9rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Redes sociais no topo ------------------------------------------------------ */
+.topbar .social{display:flex;align-items:center;gap:10px;margin-left:16px}
+.topbar .social a{color:var(--cinza);display:inline-flex;padding:4px}
+.topbar .social a:hover{color:var(--silo)}
+@media(max-width:480px){
+  .brand b{font-size:.9rem}
+  .topbar .wrap{gap:8px}
+  .topbar .social{margin-left:6px;gap:2px}
+  .topbar .social a{padding:3px}
+  .topbar .social svg{width:16px;height:16px}
+  .topbar nav a.nav-cta{font-size:.8rem;padding:6px 12px}
+}
+@media(max-width:400px){.brand b{display:none}}
