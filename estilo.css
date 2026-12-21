@@ -352,3 +352,7 @@ h2.todos{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,4vw,2
   .topbar nav a.nav-cta{font-size:.8rem;padding:6px 12px}
 }
 @media(max-width:400px){.brand b{display:none}}
+.brand b{white-space:nowrap}
+.topbar nav{gap:18px}
+.topbar .social{margin-left:10px;gap:6px}
+@media(max-width:480px){.topbar nav{gap:0}.topbar .social{margin-left:6px;gap:2px}}
